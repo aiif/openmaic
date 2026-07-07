@@ -1,0 +1,21 @@
+# =============================================================================
+# Cloudflare secrets template for the "Deploy to Cloudflare" button.
+#
+# The button reads THIS file (not the much larger .env.example) to decide which
+# secrets to show in the deploy form. Every key below is OPTIONAL — fill in ONLY
+# the provider(s) you actually use and leave the rest blank. You can add or
+# change any of these later under: Workers & Pages → your Worker →
+# Settings → Variables & Secrets.
+#
+# The full list of every supported variable lives in .env.example.
+# See DEPLOY_CLOUDFLARE.md for details.
+# =============================================================================
+
+# --- LLM providers (configure at least ONE; all optional) --------------------
+KIMI_API_KEY=
+DEEPSEEK_API_KEY=
+XIAOMI_API_KEY=
+
+# --- Optional: site-level password gate --------------------------------------
+# When set, visitors must enter this code before using the app.
+ACCESS_CODE=
